@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 10px;
+}
+
+body {
+     height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    font-family: sans-serif;
+    background-image : linear-gradient(to right bottom , purple 20%, orange 80%);
+    opacity: 0.4;
+}
+
+
+#selected{
+    width: 40rem;
+    height: 5rem;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 1.5rem;
+    border-style: none;
+    border-radius: 0.5rem;
+    background-color: rgb(216, 212, 212,1);
+     font-size: 1.8rem;
+     font-weight: 40rem;
+    
+}
+
+#selected img{
+    width: 2rem;
+    height: 2rem;
+}
+
+#select:hover{
+    cursor: pointer;
+}
+
+#socialItems{
+    width: 40rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+      border-style: none;
+    border-radius: 0.5rem;
+     background-color: rgb(216, 212, 212,1);
+     padding: 3rem 2rem;
+     font-size: 1.8rem;
+     font-weight: 40rem;
+}
+
+#socialItems:hover{
+    cursor: pointer;
+}
+
+#socialItems > div {
+    display: flex;
+    gap: 1.2rem;
+}
+
+img{
+    width: 2rem;
+
+}
+
+#twiter img{
+    border-radius: 100%;
+}
+
+#youtube img{
+    height: 1.5rem;
+    border-radius: 0.5rem;
+}
+
+.hidden{
+opacity: 0;
+}
+
